@@ -1,0 +1,46 @@
+<!doctype html>
+<html class="landing" lang="pt-BR" manifest="cache.appcache">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>MAX HEN V4</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Every run starts from here. The referrer guard in jb.js arms the chain
+         only when it was reached from this page, so that a browser restoring
+         its last session cannot re-run it unattended. -->
+    <div id="brand"><b><span class="logo">M</span> MAX HEN</b><span class="version">V4 / PS4</span></div>
+
+    <div class="shell">
+      <aside class="hero"><p class="eyebrow">MAX SYSTEM / 04</p><h1>Seu console.<br><span>Seu espaço.</span></h1><p class="subtitle">Interface independente baseada no Afterglow.</p><div class="firm"><small>FIRMWARE ALVO</small><strong>14.02</strong><span>Suporte declarado pelo projeto original</span></div></aside>
+
+      <main class="panel">
+        <p class="eyebrow">PAINEL PRINCIPAL</p><h2>GoldHEN</h2><p class="lede">Escolha a opção e inicie manualmente.</p>
+
+        <form class="pick" id="pick">
+          <label class="opt">
+            <input type="radio" name="payload" value="hen" />
+            <span>ps4-hen</span>
+          </label>
+          <label class="opt">
+            <input type="radio" name="payload" value="goldhen" checked />
+            <span>GoldHEN</span>
+          </label>
+
+          <label class="opt opt-auto">
+            <input type="checkbox" id="auto" />
+            <span>Início automático</span>
+          </label>
+
+          <button class="btn" type="submit">Iniciar</button>
+          <p class="count" id="count"></p>
+          <p class="count" id="cache" aria-live="polite"></p>
+        </form><p class="warning">O projeto original alerta sobre possíveis travamentos. Compatibilidade desta versão personalizada não validada no console.</p>
+      </main>
+    </div>
+
+    <p class="byline">MAX HEN V4 · Base: Afterglow, well0nez/m0zz · Tema não oficial</p>
+    <script src="launch.js"></script>
+  </body>
+</html>
